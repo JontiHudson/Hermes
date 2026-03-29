@@ -1,0 +1,17 @@
+{
+  "name": "hermes",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "description": "Hermes — Home personal assistant",
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "start": "bun index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
